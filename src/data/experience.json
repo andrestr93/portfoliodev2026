@@ -5,13 +5,17 @@
         "role": "Desarrollador front end",
         "startDate": "2024-09",
         "endDate": null,
-        "location": "Valencia, Comunidad Valenciana",
+        "location": "Valencia, Comunidad Valenciana (Remoto)",
         "achievements": [
             "Creación de aplicaciones a medida con Angular, TypeScript, HTML y CSS.",
             "Elaboración de código testeable y realización de tests unitarios y de integración.",
             "Adaptación de diseños gráficos de PSD y Figma a código HTML y CSS.",
             "Coordinación con equipos de backend para asegurar una integración eficiente y funcional.",
-            "Gestión de tareas en Jira y Confluence dentro de un flujo colaborativo con Git."
+            "Gestión de tareas en Jira y Confluence dentro de un flujo colaborativo con Git.",
+            "Desarrollo evolutivo y correctivo de una plataforma interna de gestión de empleados y proyectos, con módulos de asignación de equipos, matriz de habilidades y evaluación del desempeño.",
+            "Implementación de componentes reutilizables con Signals, Standalone Components y RxJS, priorizando rendimiento y escalabilidad.",
+            "Trabajo sobre pipelines reales de CI/CD y control de versiones con Git, GitHub y GitLab.",
+            "Uso de preprocesadores CSS (SASS/LESS) e integración de Claude Code en el flujo diario para acelerar refactors y resolución de incidencias."
         ],
         "technologies": [
             "Angular",
@@ -19,7 +23,16 @@
             "HTML5",
             "SASS",
             "Git",
-            "Jira"
+            "Jira",
+            "RxJS",
+            "CSS3",
+            "SCSS",
+            "LESS",
+            "GitHub",
+            "GitLab",
+            "CI/CD",
+            "Confluence",
+            "Claude Code"
         ]
     },
     {
@@ -33,14 +46,26 @@
             "Contribución en un proyecto de desarrollo con Angular y TypeScript.",
             "Desarrollo, mantenimiento y mejora de las funcionalidades del producto.",
             "Adaptación de diseños gráficos de PSD y Figma a código HTML y SCSS.",
-            "Integración de sistemas de control de versiones con Git en el flujo de trabajo."
+            "Integración de sistemas de control de versiones con Git en el flujo de trabajo.",
+            "Desarrollo full stack con Angular y TypeScript en frontend y Node.js / MongoDB en backend.",
+            "Maquetación responsive fiel a diseño con HTML5, CSS3 y preprocesadores (SASS/SCSS/LESS).",
+            "Optimización de estilos y resolución de incidencias orientadas a la estabilidad del producto."
         ],
         "technologies": [
             "Angular",
             "TypeScript",
             "Node.js",
             "SCSS",
-            "Git"
+            "Git",
+            "MongoDB",
+            "React",
+            "Ionic",
+            "Angular Universal",
+            "HTML5",
+            "CSS3",
+            "SASS",
+            "LESS",
+            "Slack"
         ]
     }
 ]
