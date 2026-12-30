@@ -29,6 +29,7 @@ const education = defineCollection({
         endDate: mesAnio.nullable(),
         location: z.string().optional(),
         certificate: image().optional(),
+        technologies: z.array(z.string()).optional(),
 
 
     }),

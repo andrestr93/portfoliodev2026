@@ -1,0 +1,26 @@
+---
+import SectionTitle from './SectionTitle.astro';
+import { site } from '../data/site';
+
+const groups = [
+  { category: 'Idiomas', items: site.languages.map(({ name, level }) => `${name}: ${level}`) },
+  { category: 'Soft skills', items: site.softSkills },
+];
+---
+
+<SectionTitle id="skills-title" eyebrow="Sobre mí" title="Idiomas y habilidades" />
+
+<div class="flex flex-col gap-6">
+  {
+    groups.map(({ category, items }) => (
+      <div class="flex flex-col items-center gap-3">
+        <h3 class="text-muted text-sm font-semibold">{category}</h3>
+        <ul class="flex flex-wrap justify-center gap-2.5">
+          {items.map((item) => (
+            <li class="border-border bg-secondary text-ink rounded-full border px-3.5 py-1.5 font-mono text-sm">{item}</li>
+          ))}
+        </ul>
+      </div>
+    ))
+  }
+</div>

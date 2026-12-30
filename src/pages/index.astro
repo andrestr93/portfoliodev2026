@@ -6,6 +6,7 @@ import Experience from '../components/experience/Experience.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionContainer from '../layouts/SectionContainer.astro';
 import Contact from '../components/Contact.astro';
+import Skills from '../components/Skills.astro';
 import Education from '../components/education/Education.astro';
 import { experiences } from '../utils/dates';
 import { education } from '../utils/dates';
@@ -27,6 +28,9 @@ import { education } from '../utils/dates';
 		</SectionContainer>
 		<SectionContainer id="education">
 			<Education education = {education}/>
+		</SectionContainer>
+		<SectionContainer id="skills">
+			<Skills />
 		</SectionContainer>
 		<SectionContainer class:list={'items-center'} id="contact">
 			<Contact/>

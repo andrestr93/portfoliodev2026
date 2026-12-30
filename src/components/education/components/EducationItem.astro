@@ -3,7 +3,7 @@
 import type { EducationItemProps as Props } from '../../../types/education';
 import ImagenCert from "../../../utils/components/ImagenCert.astro";
 const { education } = Astro.props;
-const { academic, startDate, endDate, location, certificate , title } = education
+const { academic, startDate, endDate, location, certificate , title, technologies } = education
 
 
 
@@ -27,6 +27,12 @@ const period = `${label(startDate)} — ${endDate ? label(endDate) : 'Actualidad
             <h3 class="my-2 text-md font-semibold text-heading"> {title} | {academic}</h3>
             <h3 class="my-2 text-md font-semibold text-heading">{location }</h3>
        
+
+            {technologies && (
+              <ul class="mt-4 flex flex-wrap gap-1.5" aria-label="Tecnologías">
+                {technologies.map((t) => <li class="pill">{t}</li>)}
+              </ul>
+            )}
 
                 <ul class="  flex flex-col gap-2 p-4">
 
